@@ -136,6 +136,6 @@ The out-of-fold predictions from all three models are blended equally ($0.33 \ti
 ## 📈 Visualizations
 
 ### Out-of-Fold Optimized Confusion Matrix
-The confusion matrix below demonstrates how our optimized probability decision threshold of **`0.0594`** completely eliminates False Negatives (critical churners missed) while maintaining a controlled number of False Positives (unnecessary promotional offers).
+The confusion matrix below demonstrates how our optimized probability decision threshold of **`0.0769`** completely eliminates False Negatives (critical churners missed) while maintaining a controlled number of False Positives (unnecessary promotional offers).
 
 ![Confusion Matrix](assets/confusion_matrix.png)
