@@ -1,0 +1,28 @@
+# Agent Instructions
+agent.md
+agent_instruction_prompt.md
+
+# OS files
+.DS_Store
+
+# Python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+env/
+.venv/
+.env
+
+# Cache and model artifacts
+catboost_info/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
