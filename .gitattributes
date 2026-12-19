@@ -1,2 +1,2 @@
 # Notebook is ~91% saved execution output vs ~14 KB of code
-*.ipynb linguist-detectable=false
+*.ipynb -linguist-detectable
